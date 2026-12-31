@@ -72,26 +72,35 @@
   <style>
     .poemax-three-boxes {
       display: flex;
-      gap: 10px;
+      gap: 0px;
       margin-top: 0px;
       margin-bottom: 5px;
     }
     .poemax-box {
       background-color: #f9f8f0;
-      border-radius: 10px;
-      -webkit-border-radius: 10px;
+	  border: 1px solid #e2dfd0;
+      border-radius: 0px;
+      -webkit-border-radius: 0px;
       padding: 6px 12px;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       text-align: center;
+	  transition: border-color 0.2s ease, background-color 0.2s ease;
+	}
+	.poemax-box + .poemax-box {
+      border-left: none;
 	}
 	.poemax-box.side-box {
 	  flex: 1;
 	}
 	.poemax-box.center-box {
-	  flex: 3:
+	  flex: 3;
+    }
+	.poemax-box.side-box:hover {
+      border-color: #c8c3ae; /* Subtelne przyciemnienie ramki bocznych linków po najechaniu */
+      background-color: #eae6d3;
     }
     .poemax-box a.box-link {
       text-decoration: none;
