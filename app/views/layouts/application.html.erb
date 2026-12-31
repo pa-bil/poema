@@ -67,10 +67,86 @@
       </ul>
     </div>
   </div>
+   
   <div class="main-content-wrapper">
-   <div style="background-color:#f9f8f0; border-radius: 10px; -webkit-border-radius: 10px; margin-top: 0px; margin-bottom: 5px; padding: 5px;">
-    <p><h4 style="text-align:left">Portal Poemax jest prowadzony we współpracy ze stowarzyszeniem <a href="http://salonliteracki.pl"><img src="/logo_salon_new.png" alt="Salon Literacki"></a></h4></p>
-   </div>
+  <style>
+    .poemax-three-boxes {
+      display: flex;
+      gap: 10px;
+      margin-top: 0px;
+      margin-bottom: 5px;
+    }
+    .poemax-box {
+      background-color: #f9f8f0;
+      border-radius: 10px;
+      -webkit-border-radius: 10px;
+      padding: 6px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+	}
+	.poemax-box.side-box {
+	  flex: 1;
+	}
+	.poemax-box.center-box {
+	  flex: 3:
+    }
+    .poemax-box a.box-link {
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+    }
+    .poemax-box a.box-link:hover {
+      opacity: 0.85;
+    }
+    .poemax-box img {
+      max-width: 100%;
+      height: auto;
+    }
+    @media (max-width: 768px) {
+      .poemax-three-boxes {
+        flex-direction: column;
+      }
+    }
+  </style>
+
+  <div class="poemax-three-boxes">
+    <!-- POLE 1: Link tekstowy lub graficzny -->
+    <div class="poemax-box side-box">
+      <a href="https://poemax.pl/akcje_promocyjne/2-najlepsze-publikacje" class="box-link">
+        <h4 style="margin: 0; font-size: 14px;">NAJLEPSZE PUBLIKACJE</h4>
+        <!-- Opcjonalna grafika zamiast/obok tekstu: -->
+        <!-- <img src="/sciezka_do_obrazka_1.png" alt="Opis 1"> -->
+      </a>
+    </div>
+
+    <!-- POLE 2: Dotychczasowa zawartość (środek) -->
+    <div class="poemax-box center-box">
+     <h4 style="margin: 0; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;">
+        <span>Portal Poemax jest prowadzony we współpracy ze stowarzyszeniem</span>
+        <a href="http://salonliteracki.pl" style="display: inline-flex; align-items: center;">
+          <img src="/logo_salon_new.png" alt="Salon Literacki" style="max-height: 28px;">
+        </a>
+      </h4>
+    </div>
+
+    <!-- POLE 3: Link tekstowy lub graficzny -->
+    <div class="poemax-box side-box">
+      <a href="https://poemax.pl/kontener/11-krytyka-poetycka" class="box-link">
+        <h4 style="margin: 0; font-size: 14px;">BIURKO KRYTYKA</h4>
+        <!-- Opcjonalna grafika zamiast/obok tekstu: -->
+        <!-- <img src="/sciezka_do_obrazka_2.png" alt="Opis 3"> -->
+      </a>
+    </div>
+  </div>
+   
     <div class="main-menu-left">
       <h1>Spis rzeczy</h1>
       <ul>
@@ -80,7 +156,7 @@
       </ul>
       <%= render :partial => 'layouts/left_banners' %>
       <div class="left-ban">
-      <a href="/kontener/1072-2026-dot-11-listopadowe-biurko-krytyki-poetyckiej"><img alt="Biurko Krytyka" src="/assets/a/Listopad 2026 zmniejszone.jpg"></a>
+      <a href="/kontener/1074-2025-dot-12-grudniowe-biurko-krytyki-poetyckiej"><img alt="Biurko Krytyka" src="/assets/a/Grudzień 2026 zmniejszone.jpg"></a>
       </div>
       <h1>Akcje promocyjne</h1>
       <ul>
